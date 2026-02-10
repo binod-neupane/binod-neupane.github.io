@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title></title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+    font-family: monospace;
+  }
+
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://images.unsplash.com/photo-1630695230041-8909e3204778?q=80&w=1170&auto=format&fit=crop");
+    background-size: cover;
+    background-position: center;
+  }
+
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+  }
+
+  #text {
+    position: relative;
+    z-index: 1;
+    color: #ddd;
+    font-size: 2rem;
+    letter-spacing: 0.15em;
+    opacity: 0.9;
+  }
+</style>
+</head>
+<body>
+
+<div id="text"></div>
+
+<script>
+  const el = document.getElementById("text");
+  const base = "huh";
+  let dots = 0;
+  let speed = 500;
+  let timer;
+
+  function type() {
+    el.textContent = base + ".".repeat(dots);
+    dots = (dots + 1) % 9;
+    timer = setTimeout(type, speed);
+  }
+
+  type();
+</script>
+
+</body>
+</html>
