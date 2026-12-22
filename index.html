@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title></title>
+<title>Binod Neupane | IOE Syllabus</title>
+<meta name="description" content="Binod Neupane’s site and IOE syllabus directory. Browse old and new Tribhuvan University engineering curricula by semester.">
+<link rel="canonical" href="https://binod-neupane.com.np/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <style>
@@ -39,11 +41,29 @@
     letter-spacing: 0.15em;
     opacity: 0.9;
   }
+  .syllabus-link {
+    position: fixed;
+    z-index: 2;
+    inset: auto auto 2rem 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100% - 2rem);
+    padding: .65rem 1rem;
+    color: #f4f4f4;
+    background: #142e26;
+    border: 1px solid #7da78e;
+    border-radius: .4rem;
+    text-decoration: none;
+    letter-spacing: .02em;
+  }
+  .syllabus-link:hover { background: #234b3c; }
+  .syllabus-link:focus-visible { outline: 3px solid #f4d99a; outline-offset: 4px; }
 </style>
 </head>
 <body>
 
 <div id="text"></div>
+<a class="syllabus-link" href="/ioe-syllabus/">Browse IOE syllabus</a>
 
 <script>
   const el = document.getElementById("text");
