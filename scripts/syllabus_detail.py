@@ -1,11 +1,8 @@
-"""Render the checked-in Civil Engineering source catalogue as inline HTML."""
+"""Render the checked-in programme catalogues as inline HTML."""
 import json
 import re
 from html import escape
-from pathlib import Path
 
-PATH = '/ioe-syllabus/civil-engineering/new/'
-CATALOG = Path(__file__).resolve().parents[1] / PATH.strip('/') / 'syllabus.json'
 SECTION_HEADING = re.compile(
     r'^(?:course (?:description|objectives?|contents?|outcomes?)|'
     r'practical(?:s| work| exercises| approach)?|tutorials?|laboratory(?: work| exercises)?|'
@@ -22,14 +19,14 @@ def fragment(subject):
     return f'{name}-{code}'
 
 
-def read_catalog():
-    return json.loads(CATALOG.read_text())
+def read_catalog(path):
+    return json.loads((path / 'syllabus.json').read_text())
 
 
 def source_text(text):
     result = []
     for chunk in re.split(r'\n[ \t]*\n+', text.strip()):
-        lines = [line.rstrip() for line in chunk.splitlines() if line.strip()]
+        lines = [line.expandtabs().rstrip() for line in chunk.splitlines() if line.strip()]
         paragraph = []
 
         def flush():
@@ -70,15 +67,31 @@ def scheme_html(scheme):
     )
     values = ''.join(
         f'<div><dt>{label}</dt><dd>{escape(scheme[key])}</dd></div>'
-        for label, key in pairs if scheme[key] not in ('', '-')
+        for label, key in pairs if scheme.get(key, "") not in ('', '-')
     )
-    return f'<h4>Teaching and marking scheme</h4><dl class="subject-scheme">{values}</dl>'
+    return f'<h4>Teaching and marking scheme</h4><dl class="subject-scheme">{values}</dl>' if values else ''
 
 
-def subject_panel(subject):
+def subject_panel(subject, programme, path, semester, used):
+    coverage = subject.get('coverage')
+    notes = {
+        'ocr-text': 'This text was transcribed from a scan. Check the original for notation, figures, and any unclear words.',
+        'outline-only': 'This source is a programme outline. A detailed syllabus is unavailable for this subject.',
+        'scan-review': 'The scan needs text review. Use the source PDF for the complete syllabus.',
+        'pdf-review': 'The text could not be matched reliably to this subject. Use the source PDF for the syllabus.',
+        'unlinked': 'The official curriculum lists this subject, but it does not link a detailed syllabus PDF.',
+    }
     name, code = escape(subject['name']), escape(subject['code'])
     anchor = fragment(subject)
-    page_title = escape(f'{subject["name"]} Syllabus ({subject["code"]}) | IOE Civil Engineering', quote=True)
+    if anchor in used:
+        anchor += f'-semester-{semester}'
+    suffix = 2
+    base = anchor
+    while anchor in used:
+        anchor = f'{base}-{suffix}'
+        suffix += 1
+    used.add(anchor)
+    page_title = escape(f'{subject["name"]} Syllabus ({subject["code"]}) | IOE {programme}', quote=True)
     terms = escape(subject['name'] + ' ' + subject['code'], quote=True)
     scheme = scheme_html(subject['scheme']) if 'scheme' in subject else ''
     if 'text' in subject:
@@ -92,20 +105,32 @@ def subject_panel(subject):
                 break
         content = '<h4>Full syllabus</h4>' + source_text(text)
     else:
-        content = '<p>IOE lists this subject in the curriculum table. A detailed syllabus PDF is not linked.</p>'
+        content = ''
+    note = notes.get(coverage or ('unlinked' if not content else ''))
+    if note:
+        content = f'<p class="subject-note">{escape(note)}</p>' + content
+    if source_note := subject.get('sourceNote'):
+        content += f'<p class="subject-note">{escape(source_note)}</p>'
+    if subject.get('archiveOnly'):
+        content += '<p class="subject-note">This subject is in the archive under this code. See the official curriculum for the current programme listing.</p>'
     actions = [f'<a href="#{anchor}">Link to this subject</a>']
     if 'pdf' in subject:
-        actions.append(pdf_link(subject['pdf']))
+        label = {'outline-only': 'Programme outline PDF', 'pdf-review': 'Linked source PDF'}.get(coverage, 'Original syllabus PDF')
+        actions.append(pdf_link(subject['pdf'], label))
+    if 'officialPdf' in subject and subject['officialPdf'] != subject.get('pdf'):
+        actions.append(pdf_link(subject['officialPdf'], 'PDF on IOE website'))
     if 'supplementText' in subject:
         supplemental = source_text(subject['supplementText'])
         link = pdf_link(subject['supplementPdf'], 'Original micro-syllabus PDF')
         figures = ''.join(
-            f'<figure><img loading="lazy" src="{PATH}figures/{escape(figure["file"], quote=True)}" '
+            f'<figure><img loading="lazy" src="{path}figures/{escape(figure["file"], quote=True)}" '
             f'alt="{name} micro-syllabus diagram on page {figure["page"]}">'
             f'<figcaption>Micro-syllabus diagram, page {figure["page"]}</figcaption></figure>'
             for figure in subject.get('supplementFigures', [])
         )
         content += f'<details class="supplement"><summary>Micro-syllabus</summary>{supplemental}{figures}<p>{link}</p></details>'
+    elif 'supplementPdf' in subject:
+        actions.append(pdf_link(subject['supplementPdf'], 'Original micro-syllabus PDF'))
     return f"""
       <details class="filter-item syllabus-subject" id="{anchor}" data-search="{terms}" data-subject-title="{page_title}">
         <summary><h3>{name}</h3><span class="subject-code">{code}</span></summary>
@@ -117,8 +142,9 @@ def subject_panel(subject):
       </details>"""
 
 
-def sections(catalog):
+def sections(catalog, programme, path):
     result = []
+    used = set()
     for term in catalog['semesters']:
         semester = term['semester']
         subjects = []
@@ -127,25 +153,26 @@ def sections(catalog):
                 title = escape(subject['name'])
                 codes = escape(subject['code'])
                 link = pdf_link(subject['pdf'], f'{subject["name"]} source PDF')
-                panels = ''.join(subject_panel(option) for option in subject['options'])
+                panels = ''.join(subject_panel(option, programme, path, semester, used) for option in subject['options'])
                 subjects.append(f"""
       <details class="elective-group" data-elective>
         <summary><h3>{title}</h3><span class="subject-code">{codes}</span></summary>
-        <div class="elective-intro">{scheme_html(subject['scheme'])}<p>{link}</p></div>
+        <div class="elective-intro">{scheme_html(subject.get('scheme', {}))}<p>{link}</p></div>
         <div class="elective-options">{panels}</div>
       </details>""")
             else:
-                subjects.append(subject_panel(subject))
+                subjects.append(subject_panel(subject, programme, path, semester, used))
+        semester_pdf = pdf_link(term['pdf'], 'Semester PDF') if term.get('pdf') else ''
         result.append(f"""
       <section class="semester inline-semester" id="semester-{semester}" data-semester>
-        <div class="semester-top"><h2>Semester {semester}</h2></div>
+        <div class="semester-top"><h2>Semester {semester}</h2>{semester_pdf}</div>
         {''.join(subjects)}
       </section>""")
     return result
 
 
-def structured_data(catalog, domain, title, description):
-    canonical = domain + PATH
+def structured_data(catalog, domain, path, name, title, description):
+    canonical = domain + path
     return {
         '@context': 'https://schema.org',
         '@graph': [
@@ -153,7 +180,7 @@ def structured_data(catalog, domain, title, description):
              'url': canonical, 'inLanguage': 'en', 'citation': catalog['source']},
             {'@type': 'BreadcrumbList', 'itemListElement': [
                 {'@type': 'ListItem', 'position': 1, 'name': 'IOE Syllabus', 'item': domain + '/ioe-syllabus/'},
-                {'@type': 'ListItem', 'position': 2, 'name': 'Civil Engineering, new course', 'item': canonical},
+                {'@type': 'ListItem', 'position': 2, 'name': name, 'item': canonical},
             ]},
         ],
     }

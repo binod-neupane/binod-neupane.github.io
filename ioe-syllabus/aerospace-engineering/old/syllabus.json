@@ -1,0 +1,526 @@
+{
+  "source": "https://ioe.tu.edu.np/pages/bachelor-2009-curriculum-3146",
+  "semesters": [
+    {
+      "semester": 1,
+      "subjects": [
+        {
+          "name": "Applied Mechanics",
+          "code": "CE 401",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Basic Electrical Engineering",
+          "code": "EE 401",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Engineering Drawing - I",
+          "code": "ME 401",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Engineering Mathematics - I",
+          "code": "SH 401",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Engineering Physics",
+          "code": "SH 402",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Workshop Technology",
+          "code": "ME 403",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        }
+      ]
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        {
+          "name": "Basic Electronics Engineering",
+          "code": "EX 451",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Computer Programming",
+          "code": "CT 452",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Engineering Chemistry",
+          "code": "SH 453",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Engineering Drawing- II",
+          "code": "ME 451",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Engineering Mathematics - II",
+          "code": "SH 451",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Fundamentals of Thermodynamics",
+          "code": "ME 452",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        }
+      ]
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        {
+          "name": "Computer Aided Design and Manufacturing",
+          "code": "AS 503",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Control System",
+          "code": "EE 602",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Engineering Mathematics - III",
+          "code": "SH 501",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Engineering Mechanics",
+          "code": "ME 502",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Fluid Dynamics",
+          "code": "AS 502",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Fundamentals of Aerospace Engineering",
+          "code": "AS 501",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        }
+      ]
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        {
+          "name": "Aerodynamics",
+          "code": "AS 552",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Aerospace Materials",
+          "code": "AS 551",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Applied Thermodynamics and Heat Transfer",
+          "code": "AS 553",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Probability and Statistics",
+          "code": "SH 552",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Strength of Materials",
+          "code": "ME 552",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Theory of Mechanism and Machine I",
+          "code": "ME 653",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        }
+      ]
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        {
+          "name": "Aircraft Propulsion",
+          "code": "AS 604",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Avionics",
+          "code": "AS 601",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Continuum Mechanics",
+          "code": "AS 603",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Fault Monitoring and Diagnosis",
+          "code": "AS 605",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Machine Design",
+          "code": "AS 602",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Numerical Methods",
+          "code": "SH 603",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        }
+      ]
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        {
+          "name": "Aircraft Maintenance Engineering",
+          "code": "AS 652",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Aircraft Manufacturing Process",
+          "code": "AS 651",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Aircraft Systems",
+          "code": "AS 653",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Finite Element Method",
+          "code": "ME 751",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Flight Dynamics",
+          "code": "AS 654",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Unmanned Air Vehicle Synthesis",
+          "code": "AS 655",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        }
+      ]
+    },
+    {
+      "semester": 7,
+      "subjects": [
+        {
+          "name": "Advanced Vibration",
+          "code": "AS 72503",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Air Traffic Management",
+          "code": "AS 703",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Aircraft Preliminary Design",
+          "code": "AS 701",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Aircraft Structures",
+          "code": "AS 704",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Aviation Legislation",
+          "code": "AS 72502",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Compressible Aerodynamics",
+          "code": "AS 72501",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Computational Fluid Dynamics",
+          "code": "AS 702",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Digital Signal Processing",
+          "code": "AS 72505",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Instrumentation and Sensors",
+          "code": "AS 705",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Project I",
+          "code": "AS",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Spacecraft System Engineering",
+          "code": "AS 72504",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        }
+      ]
+    },
+    {
+      "semester": 8,
+      "subjects": [
+        {
+          "name": "Advanced Spacecraft Propulsion",
+          "code": "AS 75552",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Aviation Professional Practices",
+          "code": "AS 752",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Design of Pico/Nano-satellite",
+          "code": "AS 75558",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Design of UAV avionics",
+          "code": "AS 75560",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Fatigue and Fracture Mechanics",
+          "code": "AS 76555",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Fleet Planning for Airlines",
+          "code": "AS 75554",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Human Reliability, Error and Factor in Aviation",
+          "code": "AS 76553",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Internship",
+          "code": "AS 751",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Non-destructive Testing",
+          "code": "AS 75556",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Project II",
+          "code": "AS",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Radar Communication",
+          "code": "AS 76559",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Rocket Propulsion",
+          "code": "AS 76551",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        },
+        {
+          "name": "Satellite Communication",
+          "code": "AS 76557",
+          "pdf": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf",
+          "detail": "Course outline only",
+          "officialSource": "https://mech.pcampus.edu.np/wp-content/uploads/2021/05/Aerospace-Course-Modified-2021.pdf",
+          "coverage": "outline-only"
+        }
+      ]
+    }
+  ],
+  "programmeOverview": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Website_Content/Syllabus/old/Sources/Aerospace-Engineering-2019-Course-Outline.pdf"
+}

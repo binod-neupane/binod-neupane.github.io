@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
 
-import civil_syllabus
+import syllabus_detail
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'ioe-syllabus'
@@ -131,7 +131,7 @@ def landing(programmes):
       <div class="wrap hero-inner">
         <p class="eyebrow">Institute of Engineering · Tribhuvan University</p>
         <h1>IOE syllabus</h1>
-        <p class="intro">Find semester-wise syllabus PDFs for the new and old bachelor’s curricula across {len(programmes)} engineering and architecture programmes.</p>
+        <p class="intro">Read semester-wise syllabuses for the new and old bachelor’s curricula across {len(programmes)} engineering and architecture programmes.</p>
         <a class="hero-action" href="#programmes">Browse programmes <span aria-hidden="true">↓</span></a>
       </div>
     </section>
@@ -143,51 +143,27 @@ def landing(programmes):
       </div>
       <ul class="programmes" role="list">{''.join(cards)}</ul>
       <p class="empty" hidden data-empty>No programmes match your search.</p>
+      <p class="coverage-link"><a href="{PREFIX}coverage.csv">Syllabus sources and coverage (CSV)</a></p>
     </section>"""
 
-def course(programme, curriculum, inline_catalog=None):
+def course(programme, curriculum, inline_catalog):
     name, programme_slug = programme['name'], programme['slug']
-    terms = programme['curricula'][curriculum]
     base_path = PREFIX + programme_slug + '/'
-    outline = all(s.get('detail') == 'Course outline only' for term in terms for s in term['subjects'])
+    path = base_path + curriculum + '/'
     links = []
     for kind, label in LABEL.items():
         if kind in programme['curricula']:
             current = ' aria-current="page"' if kind == curriculum else ''
             links.append(f'<a href="{base_path}{kind}/"{current}>{label}</a>')
     tab_links = ''.join(links)
-    shortcuts = ''.join(f'<a href="#semester-{term["semester"]}">{term["semester"]}</a>' for term in terms)
-    note = ''
-    if outline:
-        official = terms[0]['subjects'][0].get('officialSource', OFFICIAL[curriculum])
-        note = f'<p class="notice">The old Aerospace archive contains a <a href="{html(official)}">Pulchowk Campus course outline</a>. Detailed subject PDFs are unavailable in this collection.</p>'
-    if inline_catalog:
-        source = html(inline_catalog['source'])
-        note = ('<p class="course-source">Choose a semester, then tap a subject to read its syllabus. '
-                f'<a href="{source}">Official IOE curriculum and marking scheme</a></p>')
-    semesters = civil_syllabus.sections(inline_catalog) if inline_catalog else []
-    for term in ([] if inline_catalog else terms):
-        semester = term['semester']
-        heading = f'Semester {semester}'
-        full = (f'<a class="semester-pdf" href="{html(term["pdf"])}">Semester PDF <span class="arrow" aria-hidden="true"></span></a>'
-                if 'pdf' in term and not outline else '')
-        subjects = []
-        for subject in term['subjects']:
-            name_html, code = html(subject['name']), html(subject['code'])
-            pdf_label = 'Outline PDF' if subject.get('detail') == 'Course outline only' else 'PDF'
-            label = html(f'{pdf_label} for {subject["name"]} ({subject["code"]})')
-            subjects.append(
-                f'<tr class="filter-item" data-search="{html(subject["name"] + " " + subject["code"])}">'
-                f'<th scope="row">{name_html}</th><td class="code">{code}</td><td class="pdf-cell">'
-                f'<a href="{html(subject["pdf"])}" aria-label="{label}">{pdf_label} <span class="arrow" aria-hidden="true"></span></a></td></tr>'
-            )
-        semesters.append(f"""
-      <section class="semester" id="semester-{semester}" data-semester>
-        <div class="semester-top"><h2>{heading}</h2>{full}</div>
-        <table aria-label="{heading} syllabus"><thead><tr><th scope="col">Subject</th><th scope="col">Code</th><th scope="col">Syllabus</th></tr></thead>
-          <tbody>{''.join(subjects)}</tbody>
-        </table>
-      </section>""")
+    shortcuts = ''.join(f'<a href="#semester-{term["semester"]}">{term["semester"]}</a>'
+                        for term in inline_catalog['semesters'])
+    source = html(inline_catalog['source'])
+    note = ('<p class="course-source">Choose a semester, then tap a subject to read its available syllabus. '
+            f'<a href="{source}">Official IOE curriculum</a></p>')
+    if overview := inline_catalog.get('programmeOverview'):
+        note += f'<p class="course-source"><a href="{html(overview)}">Programme overview PDF</a></p>'
+    semesters = syllabus_detail.sections(inline_catalog, name, path)
     return f"""
     <section class="hero course-hero"><div class="wrap hero-inner">
       <nav aria-label="Breadcrumb" class="breadcrumb"><a href="{PREFIX}">IOE syllabus</a> <span aria-hidden="true">/</span> {html(name)}</nav>
@@ -210,7 +186,7 @@ def course(programme, curriculum, inline_catalog=None):
 def render(catalog):
     pages = ['/']
     listing = catalog['programmes']
-    desc = 'Browse Tribhuvan University IOE syllabus PDFs by programme and semester. Includes old and new courses for engineering and architecture.'
+    desc = 'Browse Tribhuvan University IOE syllabuses by programme and semester. Read old and new engineering and architecture course outlines online.'
     (SITE / 'index.html').write_text(page('IOE Syllabus | New and Old Courses by Semester', desc, PREFIX, landing(listing)))
     pages.append(PREFIX)
     for program in listing:
@@ -220,17 +196,12 @@ def render(catalog):
             target.mkdir(parents=True, exist_ok=True)
             name = program['name']
             title = f'IOE {name} Syllabus | {LABEL[curriculum]}'
-            desc = f'Browse the {LABEL[curriculum].lower()} IOE {name} syllabus by semester, with subject codes and PDFs from the Tribhuvan University curriculum archive.'
+            desc = f'Read the {LABEL[curriculum].lower()} IOE {name} syllabus by semester. Find subject codes, curriculum details and source PDFs.'
             if program['slug'] == 'aerospace-engineering' and curriculum == 'old':
                 desc = 'Browse the old IOE Aerospace Engineering course outline by semester, with subject codes and links to the Pulchowk Campus outline PDF.'
             path = PREFIX + relative
-            inline_catalog = None
-            schema = None
-            if path == civil_syllabus.PATH:
-                inline_catalog = civil_syllabus.read_catalog()
-                desc = ('Read the new IOE Civil Engineering syllabus for semesters 1–8. '
-                        'Expand subjects by code to see course content, teaching hours, marking schemes and official PDFs.')
-                schema = civil_syllabus.structured_data(inline_catalog, DOMAIN, title, desc)
+            inline_catalog = syllabus_detail.read_catalog(target)
+            schema = syllabus_detail.structured_data(inline_catalog, DOMAIN, path, f'{name}, {LABEL[curriculum].lower()}', title, desc)
             (target / 'index.html').write_text(page(title, desc, path, course(program, curriculum, inline_catalog), schema))
             pages.append(path)
     ET.register_namespace('', 'http://www.sitemaps.org/schemas/sitemap/0.9')

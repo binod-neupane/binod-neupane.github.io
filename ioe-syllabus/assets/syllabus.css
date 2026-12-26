@@ -181,3 +181,6 @@ footer { border-top: 1px solid var(--line); background: #eef2ea; }
 .supplement figure { margin: 1rem 0; }
 .supplement img { display: block; max-width: min(100%, 620px); height: auto; }
 .supplement figcaption { margin-top: .35rem; color: var(--muted); font-size: .84rem; }
+
+.coverage-link { margin: 1.1rem 0 0; color: var(--muted); font-size: .88rem; }
+.subject-note { color: var(--muted); }

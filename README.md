@@ -16,3 +16,15 @@ python3 scripts/build_syllabus.py
 ```
 
 Use a fresh cache directory to check for changes at the source. Each course fragment contains the course code. Opening a fragment reveals the syllabus on the programme page.
+
+## Programme syllabus pages
+
+All programme editions use an inline syllabus catalogue. The [coverage log](ioe-syllabus/coverage.csv) links entries to their source and records text coverage, including missing documents, course outlines and scans that need review. Where the programme provides an exam table, the page shows its marks separately from the syllabus text.
+
+To refresh the programme catalogues, install `lxml` and `PyMuPDF` and make `curl`, `pdftotext`, and `tesseract` available. Use the archive revision recorded in `ioe-syllabus/catalog.json` and a fresh cache for source changes:
+
+```sh
+python3 scripts/prepare_programme_sources.py --source-repo ../ioe-resources --cache ../syllabus-source-cache
+python3 scripts/import_programme_syllabuses.py --source-repo ../ioe-resources --cache ../syllabus-source-cache
+python3 scripts/build_syllabus.py
+```
