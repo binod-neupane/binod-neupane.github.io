@@ -7245,6 +7245,60 @@
     "programme": "automobile-engineering",
     "edition": "new",
     "semester": 7,
+    "code": "ENAM 412",
+    "name": "Vehicle Dynamics",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "5",
+        "marks": "6"
+      },
+      {
+        "chapters": "2",
+        "hours": "5",
+        "marks": "6"
+      },
+      {
+        "chapters": "3",
+        "hours": "4",
+        "marks": "6"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "5",
+        "hours": "8",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "6",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "4",
+        "marks": "6"
+      },
+      {
+        "chapters": "8",
+        "hours": "8",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "60",
+    "source": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Syllabus-for-website/Syllabus/new/Engineering/Automobile%20Engineering/Year/4/sem/Odd/ENAM-412-Vehicle-Dynamics.pdf",
+    "sourceKind": "official",
+    "verification": "Chapter allocation printed in the matching syllabus PDF"
+  },
+  {
+    "programme": "automobile-engineering",
+    "edition": "new",
+    "semester": 7,
     "code": "ENAM 413",
     "name": "Automobile Component Design II",
     "rows": [

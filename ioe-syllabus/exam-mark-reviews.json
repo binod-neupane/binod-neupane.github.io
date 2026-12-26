@@ -1,0 +1,40 @@
+[
+  {
+    "programme": "automobile-engineering",
+    "edition": "new",
+    "semester": 7,
+    "code": "ENAM 412",
+    "theoryExamMarks": "60",
+    "omitSchemeFields": ["theoryAssessment", "totalMarks"],
+    "note": "The revised Vehicle Dynamics syllabus gives a 60-mark final. The IOE and Thapathali programme schedules list 80. The theory assessment and overall course total await clarification.",
+    "evidence": [
+      ["IOE revised curriculum", "https://ioe.tu.edu.np/pages/automobile-engineering-curriculum-structure-2662"],
+      ["IOE subject syllabus", "https://portal.tu.edu.np/downloads/ENAM412VEHICLEDYNAMICS_2026_06_16_09_47_34.pdf"]
+    ]
+  },
+  {
+    "programme": "agriculture-engineering",
+    "edition": "new",
+    "semester": 4,
+    "code": "ENCE 258",
+    "theoryExamMarks": "60",
+    "note": "The revised Agriculture curriculum lists a 60-mark final. The subject PDF has an 80-mark chapter table. The chapter breakdown awaits a corrected source.",
+    "evidence": [
+      ["IOE revised curriculum", "https://ioe.tu.edu.np/pages/agriculture-engineering-curriculum-structure-2664"],
+      ["IOE exam notice", "https://exam.ioe.tu.edu.np/notices/15041"]
+    ]
+  },
+  {
+    "programme": "electrical-engineering",
+    "edition": "new",
+    "semester": 4,
+    "code": "ENEE 253",
+    "theoryExamMarks": "30",
+    "note": "IOE Regular and Back papers confirm a 30-mark final. The subject PDF has a 60-mark chapter table. The chapter breakdown awaits a corrected source.",
+    "evidence": [
+      ["IOE exam notice", "https://exam.ioe.tu.edu.np/notices/15041"],
+      ["2083 Bhadra Regular paper", "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Question_Bank/new/Electrical%20Engineering/Semester%204/Individual%20Papers/Electric%20Machine%20II/2083%20-%20Bhadra%20-%20Regular%20-%20Electric%20Machine%20II.pdf"],
+      ["2083 Baishakh Back paper", "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Question_Bank/new/Electrical%20Engineering/Semester%204/Individual%20Papers/Electric%20Machine%20II/2083%20-%20Baishakh%20-%20Back%20-%20Electric%20Machine%20II.pdf"]
+    ]
+  }
+]

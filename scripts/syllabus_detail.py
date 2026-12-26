@@ -23,6 +23,22 @@ def read_catalog(path):
     return json.loads((path / 'syllabus.json').read_text())
 
 
+def read_mark_reviews(site):
+    return {
+        (row['programme'], row['edition'], row['semester'], row['code']): row
+        for row in json.loads((site / 'exam-mark-reviews.json').read_text())
+    }
+
+
+def apply_mark_review(subject, review):
+    scheme = dict(subject.get('scheme', {}))
+    scheme['theoryExamMarks'] = review['theoryExamMarks']
+    for field in review.get('omitSchemeFields', []):
+        scheme.pop(field, None)
+    subject['scheme'] = scheme
+    subject['markReview'] = review
+
+
 def source_text(text):
     result = []
     for chunk in re.split(r'\n[ \t]*\n+', text.strip()):
@@ -118,8 +134,21 @@ def subject_panel(subject, programme, path, semester, used):
     page_title = escape(f'{subject["name"]} Syllabus ({subject["code"]}) | IOE {programme}', quote=True)
     terms = escape(subject['name'] + ' ' + subject['code'], quote=True)
     scheme = scheme_html(subject['scheme']) if 'scheme' in subject else ''
+    review = subject.get('markReview')
+    review_note = ''
+    if review:
+        links = ' · '.join(pdf_link(url, label) for label, url in review['evidence'])
+        review_note = f'<p class="subject-note">{escape(review["note"])} {links}</p>'
     if 'text' in subject:
         text = subject['text']
+        if review:
+            # The reviewed scheme and the source link replace the raw PDF marks table.
+            text = re.sub(
+                r'(?ms)^Final Exam[ \t]*\n.*?(?=^References[ \t]*$)',
+                'Final Examination\nThe questions will cover all chapters in the syllabus.\n\n',
+                text,
+                count=1,
+            )
         # The open panel already displays the title and code.
         compact_code = re.sub(r'\W', '', subject['code'])
         lines = text.splitlines()
@@ -160,7 +189,7 @@ def subject_panel(subject, programme, path, semester, used):
         <summary><h3>{name}</h3><span class="subject-code">{code}</span></summary>
         <div class="subject-content">
           <div class="subject-actions">{''.join(actions)}</div>
-          {scheme}{chapter_marks_html(subject.get('chapterMarks'))}
+          {scheme}{review_note}{chapter_marks_html(subject.get('chapterMarks'))}
           {content}
         </div>
       </details>"""

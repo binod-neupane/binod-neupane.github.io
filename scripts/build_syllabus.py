@@ -186,6 +186,7 @@ def course(programme, curriculum, inline_catalog):
     </div>"""
 
 def render(catalog):
+    mark_reviews = syllabus_detail.read_mark_reviews(SITE)
     marks = json.loads((SITE / 'chapter-marks.json').read_text())
     chapter_marks = {(row['programme'], row.get('edition', 'old'), row['semester'], row['code'], row['name']): row
                      for row in marks}
@@ -210,6 +211,8 @@ def render(catalog):
                 for group in term['subjects']:
                     for subject in group.get('options', [group]):
                         key = (program['slug'], curriculum, term['semester'], subject['code'], subject['name'])
+                        if review := mark_reviews.get(key[:4]):
+                            syllabus_detail.apply_mark_review(subject, review)
                         if chapter := chapter_marks.get(key):
                             subject['chapterMarks'] = chapter
             schema = syllabus_detail.structured_data(inline_catalog, DOMAIN, path, f'{name}, {LABEL[curriculum].lower()}', title, desc)

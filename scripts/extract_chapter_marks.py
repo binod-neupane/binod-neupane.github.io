@@ -10,6 +10,8 @@ from pathlib import Path
 import subprocess
 from urllib.parse import unquote, urlsplit
 
+from syllabus_detail import read_mark_reviews
+
 SITE = Path(__file__).resolve().parents[1] / 'ioe-syllabus'
 NUM = r'\d+(?:\.\d+)?'
 MARK = rf'{NUM}(?:\s*(?:or|\+)\s*{NUM})*'
@@ -165,12 +167,18 @@ def expected_marks(scheme):
 
 
 def course_rows():
+    reviews = read_mark_reviews(SITE)
     for file in sorted(SITE.glob('*/*/syllabus.json')):
         programme, edition = file.parent.parent.name, file.parent.name
         for term in json.loads(file.read_text())['semesters']:
             for row in term['subjects']:
                 for s in row.get('options',[row]):
-                    yield (programme, edition, term['semester'], s['code'], s['name']), s, expected_marks(s.get('scheme') or row.get('scheme', {}))
+                    identity = (programme, edition, term['semester'], s['code'], s['name'])
+                    scheme = dict(s.get('scheme') or row.get('scheme', {}))
+                    review = reviews.get(identity[:4])
+                    if review:
+                        scheme['theoryExamMarks'] = review['theoryExamMarks']
+                    yield identity, s, expected_marks(scheme), review
 
 
 def old_pdf_text(source, code, archive):
@@ -220,7 +228,7 @@ def build(secondary=None, archive=None):
         secondary = json.loads((SITE/'ioenotes-chapter-marks.json').read_text())
     inherited = {key(m):m for m in secondary}
     audit = []
-    for identity, subject, expected in course_rows():
+    for identity, subject, expected, review in course_rows():
         programme, edition, semester, code, name = identity
         source = subject.get('pdf','')
         text = subject.get('text','')
@@ -261,6 +269,8 @@ def build(secondary=None, archive=None):
             row['decision'] = 'Evaluation reference needs manual review'
         else:
             row['decision'] = 'No verifiable published chapter allocation located'
+        if review:
+            row['decision'] += '. ' + review['note']
         audit.append(row)
     return list(marks.values()), audit
 
