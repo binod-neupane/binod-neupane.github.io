@@ -32,3 +32,14 @@ python3 scripts/build_syllabus.py
 ### Archived IOE Notes chapter marks
 
 The old-course pages link to chapter allocations from archived IOE Notes subject pages when the curriculum supports the match. The chapter allocations are separate from the official theory and practical exam totals. The [review log](ioe-syllabus/ioenotes-marking-audit.csv) records the source pages, matches, and unresolved cases. The renderer uses the reviewed entries in `ioe-syllabus/chapter-marks.json`.
+
+### Chapter marks from syllabus PDFs
+
+The chapter-mark index covers both curriculum editions and uses the matching PDF where an allocation can be verified. The reviewed IOE Notes entries are preserved as a separate input for older courses. The [source verification log](ioe-syllabus/chapter-marks-verification.csv) and [conflict notes](ioe-syllabus/chapter-marks-conflicts.md) record the outcome of source checks.
+
+To rebuild the chapter-mark index with the old PDF page-boundary checks, use the same archive checkout as the syllabus importer.
+
+```sh
+python3 scripts/extract_chapter_marks.py --archive ../ioe-resources
+python3 scripts/build_syllabus.py
+```
