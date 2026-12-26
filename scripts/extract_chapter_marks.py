@@ -222,6 +222,21 @@ def old_pdf_text(source, code, archive):
     return ''
 
 
+def estimate_from_hours(table, exam_marks):
+    hours = [Decimal(row['hours']) for row in table['rows']]
+    total_hours = sum(hours)
+    # Distribute the remaining whole marks by largest remainder, in syllabus order on ties.
+    quotas = [divmod(h * exam_marks, total_hours) for h in hours]
+    marks = [int(whole) for whole, _ in quotas]
+    priority = sorted(range(len(quotas)), key=lambda index: quotas[index][1], reverse=True)
+    for index in priority[:exam_marks - sum(marks)]:
+        marks[index] += 1
+    return {
+        'rows': [{**row, 'marks': str(mark)} for row, mark in zip(table['rows'], marks)],
+        'totalHours': table['totalHours'], 'totalMarks': str(exam_marks),
+    }
+
+
 def build(secondary=None, archive=None):
     marks = {}
     if secondary is None:
@@ -237,7 +252,7 @@ def build(secondary=None, archive=None):
         row.update(source=source, curriculum_exam_marks=' / '.join(sorted(expected)), official_total='', secondary_total=existing['totalMarks'] if existing else '',
                    secondary_source=existing['source'] if existing else '', decision='')
         tables = {}
-        conflicting_totals = set()
+        conflicting_tables = {}
         match_code = re.sub(r'\W','',code).upper() in re.sub(r'\W','',text[:1100]).upper()
         if source and match_code and subject.get('coverage') not in ('ocr-text','scan-review'):
             if edition == 'old':
@@ -245,8 +260,10 @@ def build(secondary=None, archive=None):
             for t in (*chapter_tables(text, expected), *detailed_tables(text, expected)):
                 tables[signature(t)] = t
             if expected:
-                conflicting_totals = {t['totalMarks'] for t in (*chapter_tables(text,set()),*detailed_tables(text,set()))
-                                      if t['totalMarks'] not in expected}
+                conflicting_tables = {
+                    signature(t): t for t in (*chapter_tables(text, set()), *detailed_tables(text, set()))
+                    if t['totalMarks'] not in expected
+                }
         if len(tables)==1:
             table = next(iter(tables.values()))
             row['official_total'] = table['totalMarks']
@@ -259,9 +276,20 @@ def build(secondary=None, archive=None):
                                'verification':'Chapter allocation printed in the matching syllabus PDF'}
         elif len(tables)>1:
             row['decision'] = 'Conflicting tables in syllabus held for review'
-        elif conflicting_totals:
-            row['official_total'] = ' / '.join(sorted(conflicting_totals))
+        elif conflicting_tables:
+            row['official_total'] = ' / '.join(sorted({t['totalMarks'] for t in conflicting_tables.values()}))
             row['decision'] = 'Syllabus table and curriculum exam total conflict'
+            if review and review.get('estimateFromHours') and len(conflicting_tables) == 1:
+                table = next(iter(conflicting_tables.values()))
+                if table['totalHours'] and all(re.fullmatch(NUM, r['hours']) and Decimal(r['hours']) > 0
+                                               for r in table['rows']):
+                    estimate = estimate_from_hours(table, int(review['theoryExamMarks']))
+                    marks[identity] = {
+                        **dict(zip(('programme','edition','semester','code','name'), identity)), **estimate,
+                        'source': source, 'sourceKind': 'estimate',
+                        'verification': 'Unofficial study estimate based on each chapter group’s share of the published teaching hours',
+                    }
+                    row['decision'] += '. Hour-based study estimate displayed'
         elif existing:
             row['decision'] = 'Previously verified secondary source retained'
             marks[identity] = {**existing, 'edition':edition, 'sourceKind':'ioenotes'}

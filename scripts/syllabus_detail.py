@@ -101,11 +101,18 @@ def chapter_marks_html(scheme):
     total_hours = f'<td>{escape(scheme["totalHours"])}</td>' if hours else ''
     source = escape(scheme['source'], quote=True)
     review = escape(scheme['verification']).rstrip('.')
-    source_label = 'Syllabus PDF' if scheme.get('sourceKind') == 'official' else 'Archived IOE Notes source'
+    estimate = scheme.get('sourceKind') == 'estimate'
+    title = 'Estimated marks by chapter' if estimate else 'Exam marks by chapter'
+    table_label = 'Estimated chapter-wise marks' if estimate else 'Chapter-wise marks'
+    marks_label = 'Estimated marks' if estimate else 'Marks'
+    source_label = {
+        'official': 'Syllabus PDF',
+        'estimate': 'Teaching hours in syllabus PDF',
+    }.get(scheme.get('sourceKind'), 'Archived IOE Notes source')
     return (
-        '<section class="chapter-marks"><h4>Exam marks by chapter</h4>'
-        '<table aria-label="Chapter-wise marks">'
-        f'<thead><tr><th scope="col">Chapter or topic</th>{header_hours}<th scope="col">Marks</th></tr></thead>'
+        f'<section class="chapter-marks"><h4>{title}</h4>'
+        f'<table aria-label="{table_label}">'
+        f'<thead><tr><th scope="col">Chapter or topic</th>{header_hours}<th scope="col">{marks_label}</th></tr></thead>'
         f'<tbody>{"".join(lines)}</tbody>'
         f'<tfoot><tr><th scope="row">Total</th>{total_hours}<td>{escape(scheme["totalMarks"])}</td></tr></tfoot>'
         f'</table><p class="subject-note">{review}. <a href="{source}">{source_label}</a></p></section>'

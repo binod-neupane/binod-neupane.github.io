@@ -2772,6 +2772,55 @@
     "programme": "agriculture-engineering",
     "edition": "new",
     "semester": 4,
+    "code": "ENCE 258",
+    "name": "Soil Mechanics and Foundation Engineering",
+    "rows": [
+      {
+        "chapters": "1 and 2",
+        "hours": "8",
+        "marks": "11"
+      },
+      {
+        "chapters": "3,4 and 5",
+        "hours": "10",
+        "marks": "13"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "7"
+      },
+      {
+        "chapters": "7",
+        "hours": "5",
+        "marks": "7"
+      },
+      {
+        "chapters": "8",
+        "hours": "4",
+        "marks": "5"
+      },
+      {
+        "chapters": "9",
+        "hours": "5",
+        "marks": "7"
+      },
+      {
+        "chapters": "10 and 11",
+        "hours": "8",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "60",
+    "source": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Syllabus-for-website/Syllabus/new/Engineering/Agriculture%20Engineering/Year/2/sem/Even/ENCE-258-Soil-Mechanics-and-Foundation-Engineering.pdf",
+    "sourceKind": "estimate",
+    "verification": "Unofficial study estimate based on each chapter group’s share of the published teaching hours"
+  },
+  {
+    "programme": "agriculture-engineering",
+    "edition": "new",
+    "semester": 4,
     "code": "ENAE 251",
     "name": "Renewable Energy and Conversion Devices",
     "rows": [
@@ -20072,6 +20121,45 @@
     "source": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Syllabus-for-website/Syllabus/new/Engineering/Electrical%20Engineering/Year/2/sem/Even/ENEE-252-Power-System-Analysis-II.pdf",
     "sourceKind": "official",
     "verification": "Chapter allocation printed in the matching syllabus PDF"
+  },
+  {
+    "programme": "electrical-engineering",
+    "edition": "new",
+    "semester": 4,
+    "code": "ENEE 253",
+    "name": "Electric Machine II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "3",
+        "marks": "2"
+      },
+      {
+        "chapters": "2",
+        "hours": "16",
+        "marks": "11"
+      },
+      {
+        "chapters": "3",
+        "hours": "10",
+        "marks": "7"
+      },
+      {
+        "chapters": "4",
+        "hours": "4",
+        "marks": "2"
+      },
+      {
+        "chapters": "5",
+        "hours": "12",
+        "marks": "8"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "30",
+    "source": "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Syllabus-for-website/Syllabus/new/Engineering/Electrical%20Engineering/Year/2/sem/Even/ENEE-253-Electric-Machine-II.pdf",
+    "sourceKind": "estimate",
+    "verification": "Unofficial study estimate based on each chapter group’s share of the published teaching hours"
   },
   {
     "programme": "electrical-engineering",

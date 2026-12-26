@@ -18,7 +18,8 @@
     "semester": 4,
     "code": "ENCE 258",
     "theoryExamMarks": "60",
-    "note": "The revised Agriculture curriculum lists a 60-mark final. The subject PDF has an 80-mark chapter table. The chapter breakdown awaits a corrected source.",
+    "estimateFromHours": true,
+    "note": "The revised Agriculture curriculum lists a 60-mark final. The subject PDF has an 80-mark chapter table. The study estimate below uses the published teaching hours.",
     "evidence": [
       ["IOE revised curriculum", "https://ioe.tu.edu.np/pages/agriculture-engineering-curriculum-structure-2664"],
       ["IOE exam notice", "https://exam.ioe.tu.edu.np/notices/15041"]
@@ -30,7 +31,8 @@
     "semester": 4,
     "code": "ENEE 253",
     "theoryExamMarks": "30",
-    "note": "IOE Regular and Back papers confirm a 30-mark final. The subject PDF has a 60-mark chapter table. The chapter breakdown awaits a corrected source.",
+    "estimateFromHours": true,
+    "note": "IOE Regular and Back papers confirm a 30-mark final. The subject PDF has a 60-mark chapter table. The study estimate below uses the published teaching hours.",
     "evidence": [
       ["IOE exam notice", "https://exam.ioe.tu.edu.np/notices/15041"],
       ["2083 Bhadra Regular paper", "https://raw.githubusercontent.com/binod-neupane/ioe-resources/c517fcc983a727db9321b75addca066a7757f878/Question_Bank/new/Electrical%20Engineering/Semester%204/Individual%20Papers/Electric%20Machine%20II/2083%20-%20Bhadra%20-%20Regular%20-%20Electric%20Machine%20II.pdf"],
