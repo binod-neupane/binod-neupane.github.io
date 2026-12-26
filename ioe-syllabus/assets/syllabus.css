@@ -127,3 +127,57 @@ footer { border-top: 1px solid var(--line); background: #eef2ea; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.course-source { margin: 0 0 1.35rem; color: var(--muted); }
+.course-source a { font-weight: 700; color: var(--green); }
+
+.syllabus-subject, .elective-group { border-top: 1px solid var(--line); }
+.syllabus-subject { scroll-margin-top: 1rem; }
+.syllabus-subject > summary, .elective-group > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 1rem;
+  gap: .7rem;
+  align-items: center;
+  padding: .85rem 1.15rem;
+  cursor: pointer;
+  list-style: none;
+}
+.syllabus-subject > summary::-webkit-details-marker,
+.elective-group > summary::-webkit-details-marker { display: none; }
+.syllabus-subject > summary::after, .elective-group > summary::after {
+  content: "+";
+  font: 700 1.2rem/1 var(--heading);
+  color: var(--green);
+  text-align: right;
+}
+.syllabus-subject[open] > summary::after, .elective-group[open] > summary::after { content: "−"; }
+.syllabus-subject > summary:hover, .elective-group > summary:hover { background: #f7faf5; }
+.syllabus-subject[open] > summary, .elective-group[open] > summary { background: #edf4e9; }
+.syllabus-subject > summary:focus-visible, .elective-group > summary:focus-visible {
+  outline: 3px solid #e6a446;
+  outline-offset: -3px;
+}
+.syllabus-subject h3, .elective-group h3 { font-size: 1rem; letter-spacing: -.015em; }
+.subject-code { color: var(--muted); white-space: nowrap; font-size: .84rem; font-weight: 600; }
+.subject-content, .elective-intro { min-width: 0; padding: .85rem 1.15rem 1.15rem; }
+.subject-content h4, .elective-intro h4 { margin: 1rem 0 .65rem; font: 800 1.04rem var(--heading); }
+.subject-content h5 { margin: 1rem 0 .25rem; font: 800 .95rem var(--heading); }
+.subject-content p { max-width: 77ch; margin: .45rem 0 .8rem; overflow-wrap: anywhere; }
+.subject-actions { display: flex; flex-wrap: wrap; gap: .55rem 1.15rem; font-size: .875rem; font-weight: 700; color: var(--green); }
+.subject-scheme { display: grid; grid-template-columns: repeat(auto-fit,minmax(120px,1fr)); gap: .4rem; margin: 0; }
+.subject-scheme div { background: #f4f6ee; border: 1px solid var(--line); border-radius: 6px; padding: .43rem .55rem; }
+.subject-scheme dt { color: var(--muted); font-size: .75rem; }
+.subject-scheme dd { margin: 0; font-weight: 700; }
+.elective-options { margin-left: 1rem; border-left: 2px solid var(--line); }
+.source-columns { max-width: 100%; overflow-x: auto; margin: .65rem 0; background: #f6f7f2; border: 1px solid var(--line); border-radius: 6px; }
+.source-columns pre { margin: 0; padding: .7rem .8rem; font-size: .85rem; }
+.supplement { margin-top: .9rem; padding: .65rem; border: 1px solid var(--line); border-radius: 6px; }
+.supplement summary { cursor: pointer; font-weight: 700; }
+@media (max-width: 480px) {
+  .syllabus-subject > summary, .elective-group > summary, .subject-content, .elective-intro { padding-inline: .65rem; }
+  .subject-code { font-size: .75rem; }
+  .elective-options { margin-left: .42rem; }
+}
+.supplement figure { margin: 1rem 0; }
+.supplement img { display: block; max-width: min(100%, 620px); height: auto; }
+.supplement figcaption { margin-top: .35rem; color: var(--muted); font-size: .84rem; }

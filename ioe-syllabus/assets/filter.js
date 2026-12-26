@@ -25,3 +25,49 @@ for (const directory of document.querySelectorAll("[data-directory]")) {
   });
   empty.setAttribute("role", "status");
 }
+
+const subjectPanels = [...document.querySelectorAll("[data-subject-title]")];
+if (subjectPanels.length) {
+  const pageTitle = document.title;
+  const search = document.querySelector("#subject-query");
+
+  function syncSubject(scroll) {
+    const subject = document.getElementById(location.hash.slice(1));
+    if (subject?.hidden && search.value) {
+      search.value = "";
+      search.dispatchEvent(new Event("input"));
+    }
+    if (!subject?.matches("[data-subject-title]")) {
+      document.title = pageTitle;
+      return;
+    }
+    const elective = subject.closest("[data-elective]");
+    if (elective) elective.open = true;
+    subject.open = true;
+    document.title = subject.dataset.subjectTitle;
+    if (scroll) subject.scrollIntoView({ block: "start" });
+  }
+
+  for (const subject of subjectPanels) {
+    subject.querySelector(":scope > summary").addEventListener("click", () => {
+      requestAnimationFrame(() => {
+        if (subject.open) {
+          if (location.hash !== "#" + subject.id) history.pushState(null, "", "#" + subject.id);
+          document.title = subject.dataset.subjectTitle;
+        } else if (location.hash === "#" + subject.id) {
+          history.replaceState(null, "", "#" + subject.closest("[data-semester]").id);
+          document.title = pageTitle;
+        }
+      });
+    });
+  }
+
+  search.addEventListener("input", () => {
+    for (const group of document.querySelectorAll("[data-elective]")) {
+      group.hidden = !group.querySelector(".filter-item:not([hidden])");
+      if (search.value.trim() && !group.hidden) group.open = true;
+    }
+  });
+  window.addEventListener("hashchange", () => syncSubject(true));
+  if (location.hash) requestAnimationFrame(() => syncSubject(true));
+}

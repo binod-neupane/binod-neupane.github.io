@@ -11,6 +11,8 @@ from pathlib import Path
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
 
+import civil_syllabus
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'ioe-syllabus'
 DOMAIN = 'https://binod-neupane.com.np'
@@ -67,8 +69,12 @@ def import_catalog(repo):
         ],
     }
 
-def page(title, desc, path, content):
+def page(title, desc, path, content, schema=None):
     canonical = DOMAIN + path
+    structured = ''
+    if schema:
+        payload = json.dumps(schema, ensure_ascii=False).replace('<', r'\u003c')
+        structured = f'  <script type="application/ld+json">{payload}</script>\n'
     markup = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -82,7 +88,7 @@ def page(title, desc, path, content):
   <meta property="og:description" content="{html(desc)}">
   <meta property="og:url" content="{html(canonical)}">
   <meta name="theme-color" content="#16473a">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+{structured}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{PREFIX}assets/syllabus.css">
@@ -139,7 +145,7 @@ def landing(programmes):
       <p class="empty" hidden data-empty>No programmes match your search.</p>
     </section>"""
 
-def course(programme, curriculum):
+def course(programme, curriculum, inline_catalog=None):
     name, programme_slug = programme['name'], programme['slug']
     terms = programme['curricula'][curriculum]
     base_path = PREFIX + programme_slug + '/'
@@ -155,8 +161,12 @@ def course(programme, curriculum):
     if outline:
         official = terms[0]['subjects'][0].get('officialSource', OFFICIAL[curriculum])
         note = f'<p class="notice">The old Aerospace archive contains a <a href="{html(official)}">Pulchowk Campus course outline</a>. Detailed subject PDFs are unavailable in this collection.</p>'
-    semesters = []
-    for term in terms:
+    if inline_catalog:
+        source = html(inline_catalog['source'])
+        note = ('<p class="course-source">Choose a semester, then tap a subject to read its syllabus. '
+                f'<a href="{source}">Official IOE curriculum and marking scheme</a></p>')
+    semesters = civil_syllabus.sections(inline_catalog) if inline_catalog else []
+    for term in ([] if inline_catalog else terms):
         semester = term['semester']
         heading = f'Semester {semester}'
         full = (f'<a class="semester-pdf" href="{html(term["pdf"])}">Semester PDF <span class="arrow" aria-hidden="true"></span></a>'
@@ -214,7 +224,14 @@ def render(catalog):
             if program['slug'] == 'aerospace-engineering' and curriculum == 'old':
                 desc = 'Browse the old IOE Aerospace Engineering course outline by semester, with subject codes and links to the Pulchowk Campus outline PDF.'
             path = PREFIX + relative
-            (target / 'index.html').write_text(page(title, desc, path, course(program, curriculum)))
+            inline_catalog = None
+            schema = None
+            if path == civil_syllabus.PATH:
+                inline_catalog = civil_syllabus.read_catalog()
+                desc = ('Read the new IOE Civil Engineering syllabus for semesters 1–8. '
+                        'Expand subjects by code to see course content, teaching hours, marking schemes and official PDFs.')
+                schema = civil_syllabus.structured_data(inline_catalog, DOMAIN, title, desc)
+            (target / 'index.html').write_text(page(title, desc, path, course(program, curriculum, inline_catalog), schema))
             pages.append(path)
     ET.register_namespace('', 'http://www.sitemaps.org/schemas/sitemap/0.9')
     ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
