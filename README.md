@@ -28,3 +28,7 @@ python3 scripts/prepare_programme_sources.py --source-repo ../ioe-resources --ca
 python3 scripts/import_programme_syllabuses.py --source-repo ../ioe-resources --cache ../syllabus-source-cache
 python3 scripts/build_syllabus.py
 ```
+
+### Archived IOE Notes chapter marks
+
+The old-course pages link to chapter allocations from archived IOE Notes subject pages when the curriculum supports the match. The chapter allocations are separate from the official theory and practical exam totals. The [review log](ioe-syllabus/ioenotes-marking-audit.csv) records the source pages, matches, and unresolved cases. The renderer uses the reviewed entries in `ioe-syllabus/chapter-marks.json`.

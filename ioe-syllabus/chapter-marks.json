@@ -1,0 +1,3603 @@
+[
+  {
+    "programme": "agriculture-engineering",
+    "semester": 1,
+    "code": "SH 401",
+    "name": "Engineering Mathematics I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "14",
+        "marks": "25"
+      },
+      {
+        "chapters": "2",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "12",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112210718id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-i-455",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "agriculture-engineering",
+    "semester": 2,
+    "code": "SH 451",
+    "name": "Engineering Mathematics II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "3",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "9",
+        "marks": "15"
+      },
+      {
+        "chapters": "5",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061106id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-ii-457",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "agriculture-engineering",
+    "semester": 3,
+    "code": "SH 501",
+    "name": "Engineering Mathematics III",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "2",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "15"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061112id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-mathematics-iii-470",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 1,
+    "code": "CT 401",
+    "name": "Computer Programming",
+    "rows": [
+      {
+        "chapters": "1, 2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3, 4",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "11",
+        "hours": "8",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061020id_/http://www.ioenotes.edu.np:80/ioe-syllabus/c-programming-446",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 1,
+    "code": "ME 402",
+    "name": "Fundamentals of Thermodynamics and Heat Transfer",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "4"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "8",
+        "marks": "14"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "14"
+      },
+      {
+        "chapters": "6",
+        "hours": "8",
+        "marks": "14"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061147id_/http://www.ioenotes.edu.np:80/ioe-syllabus/thermodynamics-and-heat-transfer-459",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 1,
+    "code": "SH 401",
+    "name": "Engineering Mathematics I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "14",
+        "marks": "25"
+      },
+      {
+        "chapters": "2",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "12",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112210718id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-i-455",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 1,
+    "code": "SH 403",
+    "name": "Engineering Chemistry",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "5 or 10"
+      },
+      {
+        "chapters": "3",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7, 8",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "5 or 10"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "5 or 10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061026id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-chemistry-448",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 2,
+    "code": "CE 451",
+    "name": "Applied Mechanics",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "2",
+        "marks": "3"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "2",
+        "marks": "4"
+      },
+      {
+        "chapters": "6",
+        "hours": "9",
+        "marks": "13"
+      },
+      {
+        "chapters": "7",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "8",
+        "hours": "7",
+        "marks": "10"
+      },
+      {
+        "chapters": "9",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170117072851id_/http://www.ioenotes.edu.np:80/ioe-syllabus/applied-mechanics-111",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 2,
+    "code": "EE 451",
+    "name": "Basic Electrical Engineering",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "5"
+      },
+      {
+        "chapters": "3",
+        "hours": "12",
+        "marks": "25"
+      },
+      {
+        "chapters": "4",
+        "hours": "4",
+        "marks": "5"
+      },
+      {
+        "chapters": "5, 6",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "7",
+        "hours": "4",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "6",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "44",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061010id_/http://www.ioenotes.edu.np:80/ioe-syllabus/basic-electrical-engineering-450",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 2,
+    "code": "SH 451",
+    "name": "Engineering Mathematics II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "3",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "9",
+        "marks": "15"
+      },
+      {
+        "chapters": "5",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061106id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-ii-457",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 3,
+    "code": "SH 501",
+    "name": "Engineering Mathematics III",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "2",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "15"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061112id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-mathematics-iii-470",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 5,
+    "code": "SH 603",
+    "name": "Numerical Methods",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 5 · all; Chapter 6 · 6.1, 6.2",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 6 · 6.3; Chapter 7 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170325111804id_/http://www.ioenotes.edu.np:80/ioe-syllabus/numerical-methods-bme-588",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "civil-engineering",
+    "semester": 8,
+    "code": "CE 752",
+    "name": "Engineering Professional Practice",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 3 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 2 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 4 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 5 & 6 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 7 · all",
+        "hours": "",
+        "marks": "8"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "40",
+    "source": "https://web.archive.org/web/20170603234550id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-professional-practice-mechanical-671",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 1,
+    "code": "CT 401",
+    "name": "Computer Programming",
+    "rows": [
+      {
+        "chapters": "1, 2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3, 4",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "11",
+        "hours": "8",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061020id_/http://www.ioenotes.edu.np:80/ioe-syllabus/c-programming-446",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 1,
+    "code": "SH 401",
+    "name": "Engineering Mathematics I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "14",
+        "marks": "25"
+      },
+      {
+        "chapters": "2",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "12",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112210718id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-i-455",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 2,
+    "code": "SH 451",
+    "name": "Engineering Mathematics II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "3",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "9",
+        "marks": "15"
+      },
+      {
+        "chapters": "5",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061106id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-ii-457",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 2,
+    "code": "SH 453",
+    "name": "Engineering Chemistry",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "5 or 10"
+      },
+      {
+        "chapters": "3",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7, 8",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "5 or 10"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "5 or 10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061026id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-chemistry-448",
+    "verification": "Programme, subject, chapter hours and final marks match the archived curriculum; chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 3,
+    "code": "CT 501",
+    "name": "Object Oriented Programming",
+    "rows": [
+      {
+        "chapters": "1, 2, 4",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7, 9, 10",
+        "hours": "13",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113001735id_/http://www.ioenotes.edu.np:80/ioe-syllabus/object-oriented-programming-oop-cpp-439",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 3,
+    "code": "CT 502",
+    "name": "Theory of Computation",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "7"
+      },
+      {
+        "chapters": "2",
+        "hours": "12",
+        "marks": "21"
+      },
+      {
+        "chapters": "3",
+        "hours": "12",
+        "marks": "21"
+      },
+      {
+        "chapters": "4",
+        "hours": "10",
+        "marks": "17"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "9"
+      },
+      {
+        "chapters": "6",
+        "hours": "2",
+        "marks": "5"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151122054839id_/http://www.ioenotes.edu.np:80/ioe-syllabus/theory-of-computation-toc-436",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 3,
+    "code": "EE 501",
+    "name": "Electric Circuit Theory",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "8",
+        "marks": "12"
+      },
+      {
+        "chapters": "2",
+        "hours": "2",
+        "marks": "6"
+      },
+      {
+        "chapters": "3",
+        "hours": "10",
+        "marks": "16"
+      },
+      {
+        "chapters": "4",
+        "hours": "8",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002005id_/http://www.ioenotes.edu.np:80/ioe-syllabus/electric-circuit-theory-ect-441",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 3,
+    "code": "EX 502",
+    "name": "Digital Logic",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "3",
+        "marks": "6"
+      },
+      {
+        "chapters": "2",
+        "hours": "1",
+        "marks": "4"
+      },
+      {
+        "chapters": "3",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "2",
+        "marks": "4"
+      },
+      {
+        "chapters": "8",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "8",
+        "marks": "12"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "11",
+        "hours": "2",
+        "marks": "4"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113001629id_/http://www.ioenotes.edu.np:80/ioe-syllabus/digital-logic-dl-443",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 3,
+    "code": "SH 501",
+    "name": "Engineering Mathematics III",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "2",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "15"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061112id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-mathematics-iii-470",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 4,
+    "code": "CT 551",
+    "name": "Discrete Structure",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "12",
+        "marks": "24"
+      },
+      {
+        "chapters": "2",
+        "hours": "10",
+        "marks": "16"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "8"
+      },
+      {
+        "chapters": "4",
+        "hours": "15",
+        "marks": "32"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170207004550id_/http://www.ioenotes.edu.np:80/ioe-syllabus/discrete-structure-403",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 4,
+    "code": "CT 552",
+    "name": "Data Structure and Algorithms",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "2",
+        "marks": "4"
+      },
+      {
+        "chapters": "2",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "3",
+        "hours": "3",
+        "marks": "6"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "6",
+        "hours": "7",
+        "marks": "12"
+      },
+      {
+        "chapters": "7",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "8",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "2",
+        "marks": "4"
+      },
+      {
+        "chapters": "10",
+        "hours": "6",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151202110558id_/http://www.ioenotes.edu.np:80/ioe-syllabus/data-structure-and-algorithm-dsa-419",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 4,
+    "code": "EE 552",
+    "name": "Instrumentation I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "2",
+        "marks": "6"
+      },
+      {
+        "chapters": "2",
+        "hours": "10",
+        "marks": "16"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "16"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7",
+        "hours": "8",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002032id_/http://www.ioenotes.edu.np:80/ioe-syllabus/instrumentation-i-421",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 4,
+    "code": "EE 554",
+    "name": "Electrical Machines",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "2",
+        "hours": "8",
+        "marks": "16"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "42",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002013id_/http://www.ioenotes.edu.np:80/ioe-syllabus/electrical-machines-em-429",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 4,
+    "code": "SH 551",
+    "name": "Applied Mathematics",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "18",
+        "marks": "30"
+      },
+      {
+        "chapters": "2",
+        "hours": "9",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113001606id_/http://www.ioenotes.edu.np:80/ioe-syllabus/applied-mathematics-425",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 5,
+    "code": "EX 602",
+    "name": "Instrumentation II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "4",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "6",
+        "hours": "3",
+        "marks": "6"
+      },
+      {
+        "chapters": "7",
+        "hours": "3",
+        "marks": "6"
+      },
+      {
+        "chapters": "8",
+        "hours": "3",
+        "marks": "6"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "10",
+        "hours": "9",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002049id_/http://www.ioenotes.edu.np:80/ioe-syllabus/instrumentation-ii-second-393",
+    "verification": "Programme, subject, chapter hours and final marks match the archived curriculum; chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 6,
+    "code": "CT 652",
+    "name": "Database Management Systems",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "3",
+        "marks": "4"
+      },
+      {
+        "chapters": "2",
+        "hours": "7",
+        "marks": "12"
+      },
+      {
+        "chapters": "3",
+        "hours": "7",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "6",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "8",
+        "hours": "4",
+        "marks": "6"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "6"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151202110708id_/http://www.ioenotes.edu.np:80/ioe-be-syllabus/database-management-systems-dbms-370",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 6,
+    "code": "CT 653",
+    "name": "Artificial Intelligence",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "7"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "7"
+      },
+      {
+        "chapters": "3",
+        "hours": "5",
+        "marks": "9"
+      },
+      {
+        "chapters": "4",
+        "hours": "8",
+        "marks": "14"
+      },
+      {
+        "chapters": "5",
+        "hours": "4",
+        "marks": "7"
+      },
+      {
+        "chapters": "6",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "7",
+        "hours": "14",
+        "marks": "26"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151202110758id_/http://www.ioenotes.edu.np:80/ioe-syllabus/ioe-syllabus-artificial-intelligence-ai-378",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 6,
+    "code": "CT 655",
+    "name": "Embedded System",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "3",
+        "marks": "4"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "8"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "8"
+      },
+      {
+        "chapters": "6",
+        "hours": "8",
+        "marks": "12"
+      },
+      {
+        "chapters": "7",
+        "hours": "3",
+        "marks": "8"
+      },
+      {
+        "chapters": "8",
+        "hours": "3",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "3",
+        "marks": "8"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "8"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002027id_/http://www.ioenotes.edu.np:80/ioe-syllabus/embedded-system-382",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 7,
+    "code": "CT 703",
+    "name": "Distributed Systems",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "2",
+        "hours": "7",
+        "marks": "16"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "6",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "8",
+        "hours": "6",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3, 4, 10",
+        "hours": "11",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112005334id_/http://www.ioenotes.edu.np:80/ioe-syllabus/distributed-system-computer-engineering-712",
+    "verification": "Programme, subject, chapter hours and final marks match the archived curriculum; chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "computer-engineering",
+    "semester": 8,
+    "code": "CE 752",
+    "name": "Engineering Professional Practice",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 3 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 2 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 4 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 5 & 6 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 7 · all",
+        "hours": "",
+        "marks": "8"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "40",
+    "source": "https://web.archive.org/web/20170603234550id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-professional-practice-mechanical-671",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 1,
+    "code": "SH 401",
+    "name": "Engineering Mathematics I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "14",
+        "marks": "25"
+      },
+      {
+        "chapters": "2",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "12",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112210718id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-i-455",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 2,
+    "code": "SH 451",
+    "name": "Engineering Mathematics II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "3",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "9",
+        "marks": "15"
+      },
+      {
+        "chapters": "5",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061106id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-ii-457",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 3,
+    "code": "CT 501",
+    "name": "Object Oriented Programming",
+    "rows": [
+      {
+        "chapters": "1, 2, 4",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7, 9, 10",
+        "hours": "13",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113001735id_/http://www.ioenotes.edu.np:80/ioe-syllabus/object-oriented-programming-oop-cpp-439",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 3,
+    "code": "EE 501",
+    "name": "Electric Circuit Theory",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "8",
+        "marks": "12"
+      },
+      {
+        "chapters": "2",
+        "hours": "2",
+        "marks": "6"
+      },
+      {
+        "chapters": "3",
+        "hours": "10",
+        "marks": "16"
+      },
+      {
+        "chapters": "4",
+        "hours": "8",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002005id_/http://www.ioenotes.edu.np:80/ioe-syllabus/electric-circuit-theory-ect-441",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 3,
+    "code": "EX 502",
+    "name": "Digital Logic",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "3",
+        "marks": "6"
+      },
+      {
+        "chapters": "2",
+        "hours": "1",
+        "marks": "4"
+      },
+      {
+        "chapters": "3",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "2",
+        "marks": "4"
+      },
+      {
+        "chapters": "8",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "8",
+        "marks": "12"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "11",
+        "hours": "2",
+        "marks": "4"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113001629id_/http://www.ioenotes.edu.np:80/ioe-syllabus/digital-logic-dl-443",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 3,
+    "code": "SH 501",
+    "name": "Engineering Mathematics III",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "2",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "15"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061112id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-mathematics-iii-470",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 4,
+    "code": "EE 552",
+    "name": "Instrumentation I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "2",
+        "marks": "6"
+      },
+      {
+        "chapters": "2",
+        "hours": "10",
+        "marks": "16"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "16"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7",
+        "hours": "8",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002032id_/http://www.ioenotes.edu.np:80/ioe-syllabus/instrumentation-i-421",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 4,
+    "code": "SH 551",
+    "name": "Applied Mathematics",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "18",
+        "marks": "30"
+      },
+      {
+        "chapters": "2",
+        "hours": "9",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113001606id_/http://www.ioenotes.edu.np:80/ioe-syllabus/applied-mathematics-425",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "electrical-engineering",
+    "semester": 8,
+    "code": "CE 752",
+    "name": "Engineering Professional Practice",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 3 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 2 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 4 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 5 & 6 · all",
+        "hours": "",
+        "marks": "8"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 7 · all",
+        "hours": "",
+        "marks": "8"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "40",
+    "source": "https://web.archive.org/web/20170603234550id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-professional-practice-mechanical-671",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 1,
+    "code": "CT 401",
+    "name": "Computer Programming",
+    "rows": [
+      {
+        "chapters": "1, 2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3, 4",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "11",
+        "hours": "8",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061020id_/http://www.ioenotes.edu.np:80/ioe-syllabus/c-programming-446",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 1,
+    "code": "SH 401",
+    "name": "Engineering Mathematics I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "14",
+        "marks": "25"
+      },
+      {
+        "chapters": "2",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "12",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112210718id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-i-455",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 1,
+    "code": "SH 403",
+    "name": "Engineering Chemistry",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "5 or 10"
+      },
+      {
+        "chapters": "3",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7, 8",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "5 or 10"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "5 or 10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061026id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-chemistry-448",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 2,
+    "code": "CE 451",
+    "name": "Applied Mechanics",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "2",
+        "marks": "3"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "2",
+        "marks": "4"
+      },
+      {
+        "chapters": "6",
+        "hours": "9",
+        "marks": "13"
+      },
+      {
+        "chapters": "7",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "8",
+        "hours": "7",
+        "marks": "10"
+      },
+      {
+        "chapters": "9",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170117072851id_/http://www.ioenotes.edu.np:80/ioe-syllabus/applied-mechanics-111",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 2,
+    "code": "EE 451",
+    "name": "Basic Electrical Engineering",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "5"
+      },
+      {
+        "chapters": "3",
+        "hours": "12",
+        "marks": "25"
+      },
+      {
+        "chapters": "4",
+        "hours": "4",
+        "marks": "5"
+      },
+      {
+        "chapters": "5, 6",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "7",
+        "hours": "4",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "6",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "44",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061010id_/http://www.ioenotes.edu.np:80/ioe-syllabus/basic-electrical-engineering-450",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 2,
+    "code": "SH 451",
+    "name": "Engineering Mathematics II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "3",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "9",
+        "marks": "15"
+      },
+      {
+        "chapters": "5",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061106id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-ii-457",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 3,
+    "code": "CT 501",
+    "name": "Object Oriented Programming",
+    "rows": [
+      {
+        "chapters": "1, 2, 4",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7, 9, 10",
+        "hours": "13",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113001735id_/http://www.ioenotes.edu.np:80/ioe-syllabus/object-oriented-programming-oop-cpp-439",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 3,
+    "code": "SH 501",
+    "name": "Engineering Mathematics III",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "2",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "15"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061112id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-mathematics-iii-470",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 4,
+    "code": "GE 552",
+    "name": "Fundamental of Surveying II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "3",
+        "marks": "8"
+      },
+      {
+        "chapters": "2",
+        "hours": "7",
+        "marks": "12"
+      },
+      {
+        "chapters": "3",
+        "hours": "7",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "7",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "7",
+        "marks": "12"
+      },
+      {
+        "chapters": "6",
+        "hours": "7",
+        "marks": "12"
+      },
+      {
+        "chapters": "7",
+        "hours": "7",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170325131609id_/http://www.ioenotes.edu.np:80/ioe-syllabus/fundamentals-surveying-ii-1866",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "geomatics-engineering",
+    "semester": 4,
+    "code": "SH 551",
+    "name": "Applied Mathematics",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "18",
+        "marks": "30"
+      },
+      {
+        "chapters": "2",
+        "hours": "9",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113001606id_/http://www.ioenotes.edu.np:80/ioe-syllabus/applied-mathematics-425",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "industrial-engineering",
+    "semester": 1,
+    "code": "SH 401",
+    "name": "Engineering Mathematics I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "14",
+        "marks": "25"
+      },
+      {
+        "chapters": "2",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "12",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112210718id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-i-455",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "industrial-engineering",
+    "semester": 2,
+    "code": "SH 451",
+    "name": "Engineering Mathematics II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "3",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "9",
+        "marks": "15"
+      },
+      {
+        "chapters": "5",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061106id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-ii-457",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "industrial-engineering",
+    "semester": 3,
+    "code": "SH 501",
+    "name": "Engineering Mathematics III",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "2",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "15"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061112id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-mathematics-iii-470",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "industrial-engineering",
+    "semester": 4,
+    "code": "EE 554",
+    "name": "Electrical Machines",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "2",
+        "hours": "8",
+        "marks": "16"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "42",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002013id_/http://www.ioenotes.edu.np:80/ioe-syllabus/electrical-machines-em-429",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "industrial-engineering",
+    "semester": 4,
+    "code": "ME 552",
+    "name": "Strength of Materials",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3 & 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 5 & 6 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 7 & 8 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 9 & 10 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170507001426id_/http://www.ioenotes.edu.np:80/ioe-syllabus/strength-of-materials-581",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 1,
+    "code": "CT 401",
+    "name": "Computer Programming",
+    "rows": [
+      {
+        "chapters": "1, 2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3, 4",
+        "hours": "5",
+        "marks": "8"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "11",
+        "hours": "8",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061020id_/http://www.ioenotes.edu.np:80/ioe-syllabus/c-programming-446",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 1,
+    "code": "ME 402",
+    "name": "Fundamentals of Thermodynamics and Heat Transfer",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "4"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "8",
+        "marks": "14"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "14"
+      },
+      {
+        "chapters": "6",
+        "hours": "8",
+        "marks": "14"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061147id_/http://www.ioenotes.edu.np:80/ioe-syllabus/thermodynamics-and-heat-transfer-459",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 1,
+    "code": "SH 401",
+    "name": "Engineering Mathematics I",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "14",
+        "marks": "25"
+      },
+      {
+        "chapters": "2",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "12",
+        "marks": "20"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112210718id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-i-455",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 1,
+    "code": "SH 403",
+    "name": "Engineering Chemistry",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "5 or 10"
+      },
+      {
+        "chapters": "3",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "7, 8",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "9",
+        "hours": "4",
+        "marks": "5 or 10"
+      },
+      {
+        "chapters": "10",
+        "hours": "4",
+        "marks": "5 or 10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061026id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-chemistry-448",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 2,
+    "code": "CE 451",
+    "name": "Applied Mechanics",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "2",
+        "marks": "3"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "2",
+        "marks": "4"
+      },
+      {
+        "chapters": "6",
+        "hours": "9",
+        "marks": "13"
+      },
+      {
+        "chapters": "7",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "8",
+        "hours": "7",
+        "marks": "10"
+      },
+      {
+        "chapters": "9",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170117072851id_/http://www.ioenotes.edu.np:80/ioe-syllabus/applied-mechanics-111",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 2,
+    "code": "EE 451",
+    "name": "Basic Electrical Engineering",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "4",
+        "marks": "5"
+      },
+      {
+        "chapters": "3",
+        "hours": "12",
+        "marks": "25"
+      },
+      {
+        "chapters": "4",
+        "hours": "4",
+        "marks": "5"
+      },
+      {
+        "chapters": "5, 6",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "7",
+        "hours": "4",
+        "marks": "10"
+      },
+      {
+        "chapters": "8",
+        "hours": "6",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "44",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061010id_/http://www.ioenotes.edu.np:80/ioe-syllabus/basic-electrical-engineering-450",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 2,
+    "code": "SH 451",
+    "name": "Engineering Mathematics II",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "2",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "3",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "4",
+        "hours": "9",
+        "marks": "15"
+      },
+      {
+        "chapters": "5",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "6",
+        "hours": "5",
+        "marks": "10"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061106id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-math-ii-457",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 3,
+    "code": "ME 502",
+    "name": "Engineering Mechanics",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 2 & 3 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 4 & 7 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 6 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 1, 8 & 9 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170603235305id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-mechanics-568",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 3,
+    "code": "ME 503",
+    "name": "Metrology",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1, 2, 3 & 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 5, 6, 7 & 8 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 9 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 10, 11 & 12 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 13, 14 & 15 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170530112327id_/http://www.ioenotes.edu.np:80/ioe-syllabus/metrology-mechanical-engineering-571",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 3,
+    "code": "ME 504",
+    "name": "Applied Thermodynamics",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 · 1.1 to 1.4",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 1 · 1.5; Chapter 4 · 4.5 to 4.6",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 3 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 4 · 4.1 to 4.4",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170301140602id_/http://www.ioenotes.edu.np:80/ioe-syllabus/applied-thermodynamics-574",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 3,
+    "code": "SH 501",
+    "name": "Engineering Mathematics III",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "11",
+        "marks": "20"
+      },
+      {
+        "chapters": "2",
+        "hours": "12",
+        "marks": "20"
+      },
+      {
+        "chapters": "3",
+        "hours": "8",
+        "marks": "15"
+      },
+      {
+        "chapters": "4",
+        "hours": "5",
+        "marks": "10"
+      },
+      {
+        "chapters": "5",
+        "hours": "9",
+        "marks": "15"
+      }
+    ],
+    "totalHours": "45",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151112061112id_/http://www.ioenotes.edu.np:80/ioe-syllabus/engineering-mathematics-iii-470",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 4,
+    "code": "EE 554",
+    "name": "Electrical Machines",
+    "rows": [
+      {
+        "chapters": "1",
+        "hours": "4",
+        "marks": "8"
+      },
+      {
+        "chapters": "2",
+        "hours": "8",
+        "marks": "16"
+      },
+      {
+        "chapters": "3",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "4",
+        "hours": "6",
+        "marks": "12"
+      },
+      {
+        "chapters": "5",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "6",
+        "hours": "6",
+        "marks": "10"
+      },
+      {
+        "chapters": "7",
+        "hours": "6",
+        "marks": "12"
+      }
+    ],
+    "totalHours": "42",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20151113002013id_/http://www.ioenotes.edu.np:80/ioe-syllabus/electrical-machines-em-429",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 4,
+    "code": "ME 552",
+    "name": "Strength of Materials",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3 & 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 5 & 6 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 7 & 8 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 9 & 10 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170507001426id_/http://www.ioenotes.edu.np:80/ioe-syllabus/strength-of-materials-581",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 4,
+    "code": "ME 553",
+    "name": "Instrumentation and Measurement",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1, 2 & 3 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 6 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 7 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170422143059id_/http://www.ioenotes.edu.np:80/ioe-syllabus/instrumentation-and-measurement-584",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 4,
+    "code": "ME 554",
+    "name": "Fluid Mechanics",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1, 2 & 3 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 5 & 8 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 6 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 7 & 9 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170601012959id_/http://www.ioenotes.edu.np:80/ioe-syllabus/ioe-syllabus-fluid-mechanics-586",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 5,
+    "code": "EE 602",
+    "name": "Control System",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1, 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3, 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 6, 8 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 7 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170325142414id_/http://www.ioenotes.edu.np:80/ioe-syllabus/control-system-591",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 5,
+    "code": "ME 602",
+    "name": "Mechanics of Solids",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1, 2 & 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3 & 5 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 6 & 7 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 8 & 9 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 10, 11 & 12 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170603234503id_/http://www.ioenotes.edu.np:80/ioe-syllabus/mechanics-of-solids-596",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 5,
+    "code": "ME 604",
+    "name": "Heat Transfer",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 2 · 2.1 to 2.6",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 2 · 2.7 & 2.8; Chapter 3 · 3.1 to 3.4",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 3 · 3.5; Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 1 & 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 6 & 7 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170603234556id_/http://www.ioenotes.edu.np:80/ioe-syllabus/heat-transfer-598",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 5,
+    "code": "ME 605",
+    "name": "Fluid Machines",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 2 · all; Chapter 3 · 3.1 & 3.2",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 3 · 3.3 to 3.6",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170601183826id_/http://www.ioenotes.edu.np:80/ioe-syllabus/fluid-machines-601",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 5,
+    "code": "SH 603",
+    "name": "Numerical Methods",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 5 · all; Chapter 6 · 6.1, 6.2",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 6 · 6.3; Chapter 7 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170325111804id_/http://www.ioenotes.edu.np:80/ioe-syllabus/numerical-methods-bme-588",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 6,
+    "code": "ME 652",
+    "name": "Industrial Engineering and Management",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 · all; Chapter 2 · 2.1 & 2.2",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 2 · 2.3 to 2.6",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 3 & 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 5 & 6 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 7 & 8 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20161101035303id_/http://www.ioenotes.edu.np:80/ioe-syllabus/industrial-engineering-and-management-612",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 6,
+    "code": "ME 654",
+    "name": "Internal Combustion Engines",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3 · all; Chapter 4 · 4.1 to 4.4",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 4 · 4.5 & 4.6; Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 6 & 7 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 8 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170412093137id_/http://www.ioenotes.edu.np:80/ioe-syllabus/internal-combustion-engines-617",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 6,
+    "code": "ME 655",
+    "name": "Energy Resources",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 & 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3 & 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 5 · all; Chapter 6 · 6.1 to 6.3",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 6 · 6.4 & 6.5; Chapter 7 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 8 & 9 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170603235300id_/http://www.ioenotes.edu.np:80/ioe-syllabus/energy-resources-619",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 7,
+    "code": "ME 701",
+    "name": "Machine Design II",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1, 2 & 3 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 4 & 8 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 6 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 7 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170603234611id_/http://www.ioenotes.edu.np:80/ioe-syllabus/machine-design-ii-623",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 7,
+    "code": "ME 704",
+    "name": "Turbo Machines",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 2 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 3 & 6 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20160629011812id_/http://www.ioenotes.edu.np:80/ioe-syllabus/turbo-machines-633",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  },
+  {
+    "programme": "mechanical-engineering",
+    "semester": 8,
+    "code": "ME 751",
+    "name": "Finite Element Method",
+    "rows": [
+      {
+        "chapters": "Unit 1 — Chapter 1, 2 & 7 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 2 — Chapter 3 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 3 — Chapter 4 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 4 — Chapter 5 · all",
+        "hours": "",
+        "marks": "16"
+      },
+      {
+        "chapters": "Unit 5 — Chapter 6 · all",
+        "hours": "",
+        "marks": "16"
+      }
+    ],
+    "totalHours": "",
+    "totalMarks": "80",
+    "source": "https://web.archive.org/web/20170603234814id_/http://www.ioenotes.edu.np:80/ioe-syllabus/finite-element-method-mechanical-engineering-668",
+    "verification": "Course code, programme link or syllabus content, and final marks match the archive. Chapter allocation is from IOE Notes"
+  }
+]

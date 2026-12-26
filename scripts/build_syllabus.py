@@ -143,7 +143,8 @@ def landing(programmes):
       </div>
       <ul class="programmes" role="list">{''.join(cards)}</ul>
       <p class="empty" hidden data-empty>No programmes match your search.</p>
-      <p class="coverage-link"><a href="{PREFIX}coverage.csv">Syllabus sources and coverage (CSV)</a></p>
+      <p class="coverage-link"><a href="{PREFIX}coverage.csv">Syllabus sources and coverage (CSV)</a>
+      · <a href="{PREFIX}ioenotes-marking-audit.csv">IOE Notes marking review (CSV)</a></p>
     </section>"""
 
 def course(programme, curriculum, inline_catalog):
@@ -184,6 +185,8 @@ def course(programme, curriculum, inline_catalog):
     </div>"""
 
 def render(catalog):
+    marks = json.loads((SITE / 'chapter-marks.json').read_text())
+    chapter_marks = {(row['programme'], row['semester'], row['code'], row['name']): row for row in marks}
     pages = ['/']
     listing = catalog['programmes']
     desc = 'Browse Tribhuvan University IOE syllabuses by programme and semester. Read old and new engineering and architecture course outlines online.'
@@ -201,6 +204,12 @@ def render(catalog):
                 desc = 'Browse the old IOE Aerospace Engineering course outline by semester, with subject codes and links to the Pulchowk Campus outline PDF.'
             path = PREFIX + relative
             inline_catalog = syllabus_detail.read_catalog(target)
+            if curriculum == 'old':
+                for term in inline_catalog['semesters']:
+                    for subject in term['subjects']:
+                        key = (program['slug'], term['semester'], subject['code'], subject['name'])
+                        if chapter := chapter_marks.get(key):
+                            subject['chapterMarks'] = chapter
             schema = syllabus_detail.structured_data(inline_catalog, DOMAIN, path, f'{name}, {LABEL[curriculum].lower()}', title, desc)
             (target / 'index.html').write_text(page(title, desc, path, course(program, curriculum, inline_catalog), schema))
             pages.append(path)

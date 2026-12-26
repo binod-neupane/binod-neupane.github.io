@@ -184,3 +184,10 @@ footer { border-top: 1px solid var(--line); background: #eef2ea; }
 
 .coverage-link { margin: 1.1rem 0 0; color: var(--muted); font-size: .88rem; }
 .subject-note { color: var(--muted); }
+
+.chapter-marks { margin-block: 1.25rem; }
+.chapter-marks table { border: 1px solid var(--line); }
+.chapter-marks thead, .chapter-marks tfoot { background: #eef4e9; }
+.chapter-marks tfoot { font-weight: 700; }
+.chapter-marks th, .chapter-marks td { vertical-align: top; }
+.chapter-marks td { white-space: nowrap; }

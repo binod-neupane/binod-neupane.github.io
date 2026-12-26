@@ -72,6 +72,29 @@ def scheme_html(scheme):
     return f'<h4>Teaching and marking scheme</h4><dl class="subject-scheme">{values}</dl>' if values else ''
 
 
+def chapter_marks_html(scheme):
+    if not scheme:
+        return ''
+    hours = bool(scheme['totalHours'])
+    header_hours = '<th scope="col">Hours</th>' if hours else ''
+    lines = []
+    for row in scheme['rows']:
+        chapter = escape(row['chapters'])
+        time = f'<td>{escape(row["hours"])}</td>' if hours else ''
+        lines.append(f'<tr><th scope="row">{chapter}</th>{time}<td>{escape(row["marks"])}</td></tr>')
+    total_hours = f'<td>{escape(scheme["totalHours"])}</td>' if hours else ''
+    source = escape(scheme['source'], quote=True)
+    review = escape(scheme['verification']).rstrip('.')
+    return (
+        '<section class="chapter-marks"><h4>Exam marks by chapter</h4>'
+        '<table aria-label="Chapter-wise marks">'
+        f'<thead><tr><th scope="col">Chapter or topic</th>{header_hours}<th scope="col">Marks</th></tr></thead>'
+        f'<tbody>{"".join(lines)}</tbody>'
+        f'<tfoot><tr><th scope="row">Total</th>{total_hours}<td>{escape(scheme["totalMarks"])}</td></tr></tfoot>'
+        f'</table><p class="subject-note">{review}. <a href="{source}">Archived IOE Notes source</a></p></section>'
+    )
+
+
 def subject_panel(subject, programme, path, semester, used):
     coverage = subject.get('coverage')
     notes = {
@@ -136,7 +159,7 @@ def subject_panel(subject, programme, path, semester, used):
         <summary><h3>{name}</h3><span class="subject-code">{code}</span></summary>
         <div class="subject-content">
           <div class="subject-actions">{''.join(actions)}</div>
-          {scheme}
+          {scheme}{chapter_marks_html(subject.get('chapterMarks'))}
           {content}
         </div>
       </details>"""
